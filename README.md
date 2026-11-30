@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #53
+### ⚽ Daily LJASP puzzle &middot; #54
 
 From [LJASP](https://play.ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Yellow XI 0 &ndash; 3 Gold XI** &middot; 65'
+**Gold XI 1 &ndash; 2 Claret XI** &middot; 46'
 
-> Around the hour mark, the clock is turning against the visitors.
+> Half-time, and the visitors are being squeezed.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Keep the shape and balance, change nothing reckless" and the engine boosts physicality (+10) and sharpness (+8) and cuts risk (-10). The visitors hold their structure, keeping the lines tight and refusing to open up.
+Call "Fresh legs: refresh the flanks and midfield energy" and the engine boosts stamina (+12), physicality (+10) and morale (+8) at no added risk. A double change at the break: fresh legs on the field as the visitors try to match the hosts' relentless running.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-11-29.</sub>
+<sub>Seeded by date. Last run: 2026-11-30.</sub>
 
 ---
 
