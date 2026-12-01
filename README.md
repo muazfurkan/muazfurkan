@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #54
+### ⚽ Daily LJASP puzzle &middot; #56
 
 From [LJASP](https://play.ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Gold XI 1 &ndash; 2 Claret XI** &middot; 46'
+**Gold XI 0 &ndash; 4 Red XI** &middot; 46'
 
-> Half-time, and the visitors are being squeezed.
+> Half-time, and the dressing room is quiet.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Fresh legs: refresh the flanks and midfield energy" and the engine boosts stamina (+12), physicality (+10) and morale (+8) at no added risk. A double change at the break: fresh legs on the field as the visitors try to match the hosts' relentless running.
+Call "Go wide: fresh wingers to attack the space behind the full-backs" and the engine boosts wing pressure (+12) and momentum (+8), but adds risk (+10). The visitors emerge with fresh legs on the flanks, and the wingers immediately stretch the home full-backs.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-11-30.</sub>
+<sub>Seeded by date. Last run: 2026-12-02.</sub>
 
 ---
 
