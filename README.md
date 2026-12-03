@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #56
+### ⚽ Daily LJASP puzzle &middot; #57
 
 From [LJASP](https://play.ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Gold XI 0 &ndash; 4 Red XI** &middot; 46'
+**Gold XI 0 &ndash; 4 Red XI** &middot; 68'
 
-> Half-time, and the dressing room is quiet.
+> Sixty-eight minutes gone.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Go wide: fresh wingers to attack the space behind the full-backs" and the engine boosts wing pressure (+12) and momentum (+8), but adds risk (+10). The visitors emerge with fresh legs on the flanks, and the wingers immediately stretch the home full-backs.
+Call "All in: extra striker, push everyone forward" and the engine boosts momentum (+10), but adds risk (+14). The visitors throw caution to the wind, with another forward on and bodies flooding the box.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-02.</sub>
+<sub>Seeded by date. Last run: 2026-12-03.</sub>
 
 ---
 
