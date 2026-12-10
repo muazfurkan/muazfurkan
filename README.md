@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #63
+### ⚽ Daily LJASP puzzle &middot; #64
 
 From [LJASP](https://play.ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Claret XI 2 &ndash; 3 Yellow XI** &middot; 68'
+**Gold XI 0 &ndash; 2 Sky Blue XI** &middot; 46'
 
-> The decisive phase has arrived.
+> Half-time away from home.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "All in: extra striker, full-backs bombing forward" and the engine boosts momentum (+12), but adds risk (+12). The home side throw caution aside.
+Call "Push the whole block up and press high" and the engine boosts physicality (+12) and momentum (+10), but costs stamina (-10). The visitors come out on the front foot, red and yellow shirts swarming the home centre-backs from the very first pass.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-09.</sub>
+<sub>Seeded by date. Last run: 2026-12-10.</sub>
 
 ---
 
