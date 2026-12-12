@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #66
+### ⚽ Daily LJASP puzzle &middot; #67
 
-From [LJASP](https://play.ljasp.com), a deterministic football management simulation I build. A new decision every day.
+From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Black XI 0 &ndash; 1 Yellow XI** &middot; 46'
+**Black XI 0 &ndash; 1 Yellow XI** &middot; 67'
 
-> Half-time in the derby.
+> Sixty-seven minutes gone and the clock is becoming the hosts' ally.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Add width: send a winger on and attack the full-back space" and the engine boosts wing pressure (+12) and momentum (+10), but adds risk (+10). Fresh legs on the flank as the visitors look to stretch the home full-backs from the restart.
+Call "Hold the shape and wait for a counter-attacking chance" and the engine boosts sharpness (+10), stamina (+10) and morale (+8) at no added risk. No gamble yet.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-12.</sub>
+<sub>Seeded by date. Last run: 2026-12-13.</sub>
 
 ---
 
