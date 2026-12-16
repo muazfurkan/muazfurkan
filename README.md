@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #68
+### ⚽ Daily LJASP puzzle &middot; #70
 
 From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Yellow XI 1 &ndash; 2 Gold XI** &middot; 70'
+**Black XI 0 &ndash; 1 Orange XI** &middot; 46'
 
-> Twenty minutes left and the derby is on a knife-edge.
+> Half-time, away from home, and the night is going nowhere.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Inject fresh legs in midfield to beat the press" and the engine boosts stamina (+14), sharpness (+9) and morale (+8) at no added risk. Fresh legs arrive in the engine room, and the tired midfield is refreshed to break the opponent's press.
+Call "Stay the course: same shape, patient circulation, wait for the gap" and the engine boosts sharpness (+10), morale (+8) and stamina (+8) at no added risk. No changes at the break.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-14.</sub>
+<sub>Seeded by date. Last run: 2026-12-16.</sub>
 
 ---
 
