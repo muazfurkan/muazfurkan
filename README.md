@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #70
+### ⚽ Daily LJASP puzzle &middot; #71
 
 From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Black XI 0 &ndash; 1 Orange XI** &middot; 46'
+**Gold XI 0 &ndash; 1 Navy XI** &middot; 46'
 
-> Half-time, away from home, and the night is going nowhere.
+> Half-time, and the visitors have had plenty of the ball but too little end product against a packed, well-drilled defence.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Stay the course: same shape, patient circulation, wait for the gap" and the engine boosts sharpness (+10), morale (+8) and stamina (+8) at no added risk. No changes at the break.
+Call "Stay balanced: keep shape and guard against the counter" and the engine boosts stamina (+10) and morale (+8) at no added risk. The visitors come out unchanged in spirit: compact, patient and wary of the hosts' quick breaks.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-16.</sub>
+<sub>Seeded by date. Last run: 2026-12-17.</sub>
 
 ---
 
