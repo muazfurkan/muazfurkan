@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #72
+### ⚽ Daily LJASP puzzle &middot; #73
 
 From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Claret XI 0 &ndash; 3 Red XI** &middot; 46'
+**Claret XI 0 &ndash; 3 Red XI** &middot; 66'
 
-> Half-time.
+> The decisive phase of the second half.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Stay patient: keep the ball and probe for the gap" and the engine boosts creativity (+10) and sharpness (+8) and cuts risk (-8). The home side settle into long spells of possession, circulating the ball calmly and waiting for a gap to appear in the visitors' block.
+Call "Double change: fresh legs in midfield and a new striker" and the engine boosts stamina (+12), finishing (+10) and momentum (+10) at no added risk. Fresh energy on the touchline: a new forward is sent on to run at the tiring visitors' defence.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-18.</sub>
+<sub>Seeded by date. Last run: 2026-12-19.</sub>
 
 ---
 
