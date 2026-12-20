@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #73
+### ⚽ Daily LJASP puzzle &middot; #74
 
 From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Claret XI 0 &ndash; 3 Red XI** &middot; 66'
+**Black XI 0 &ndash; 1 Green XI** &middot; 68'
 
-> The decisive phase of the second half.
+> The clock is running down and the cup tie hangs on a knife-edge.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Double change: fresh legs in midfield and a new striker" and the engine boosts stamina (+12), finishing (+10) and momentum (+10) at no added risk. Fresh energy on the touchline: a new forward is sent on to run at the tiring visitors' defence.
+Call "Crank up the tempo and exploit tiring legs" and the engine boosts momentum (+10), stamina (+10) and sharpness (+8) at no added risk. The tempo rises sharply.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-19.</sub>
+<sub>Seeded by date. Last run: 2026-12-20.</sub>
 
 ---
 
