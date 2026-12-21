@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #74
+### ⚽ Daily LJASP puzzle &middot; #75
 
 From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Black XI 0 &ndash; 1 Green XI** &middot; 68'
+**Gold XI 1 &ndash; 4 Red XI** &middot; 46'
 
-> The clock is running down and the cup tie hangs on a knife-edge.
+> Half-time in a hostile atmosphere.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Crank up the tempo and exploit tiring legs" and the engine boosts momentum (+10), stamina (+10) and sharpness (+8) at no added risk. The tempo rises sharply.
+Call "Tighten the block and shut down the counters" and the engine boosts physicality (+12) and morale (+8) and cuts risk (-10). The visitors return with a deeper, narrower shape, cutting the passing lanes the hosts used to break so freely.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-20.</sub>
+<sub>Seeded by date. Last run: 2026-12-21.</sub>
 
 ---
 
