@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #77
+### ⚽ Daily LJASP puzzle &middot; #78
 
 From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Gold XI 0 &ndash; 2 Red XI** &middot; 46'
+**Black XI 1 &ndash; 2 Red XI** &middot; 46'
 
-> Half-time in the cup tie.
+> Half-time in a hostile atmosphere.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Overload the flanks with overlapping full-backs" and the engine boosts wing pressure (+13) and momentum (+8), but costs stamina (-8). The full-backs bomb on from the restart, stretching the visitors across the whole width of the pitch.
+Call "Match their intensity: win every duel and every second ball" and the engine boosts physicality (+12) and momentum (+10), but costs stamina (-8). The tempo rises immediately after the restart.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-23.</sub>
+<sub>Seeded by date. Last run: 2026-12-24.</sub>
 
 ---
 
