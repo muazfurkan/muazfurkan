@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #78
+### ⚽ Daily LJASP puzzle &middot; #79
 
 From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Black XI 1 &ndash; 2 Red XI** &middot; 46'
+**Black XI 1 &ndash; 2 Red XI** &middot; 65'
 
-> Half-time in a hostile atmosphere.
+> Sixty-five minutes gone and the noise in the stands is deafening.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Match their intensity: win every duel and every second ball" and the engine boosts physicality (+12) and momentum (+10), but costs stamina (-8). The tempo rises immediately after the restart.
+Call "Double wing change: fresh legs out wide to stretch the play" and the engine boosts wing pressure (+14) and momentum (+10) at no added risk. A double change out wide.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-24.</sub>
+<sub>Seeded by date. Last run: 2026-12-25.</sub>
 
 ---
 
