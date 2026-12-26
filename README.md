@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #79
+### ⚽ Daily LJASP puzzle &middot; #80
 
 From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Black XI 1 &ndash; 2 Red XI** &middot; 65'
+**Yellow XI 0 &ndash; 2 Red XI** &middot; 46'
 
-> Sixty-five minutes gone and the noise in the stands is deafening.
+> Half-time.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Double wing change: fresh legs out wide to stretch the play" and the engine boosts wing pressure (+14) and momentum (+10) at no added risk. A double change out wide.
+Call "Stretch the pitch: bring on wingers and pin the full-backs back" and the engine boosts wing pressure (+14) and momentum (+10), but adds risk (+8). Width is the new plan: wide men hug the touchline and the opponent's full-backs are suddenly stretched to breaking point.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-25.</sub>
+<sub>Seeded by date. Last run: 2026-12-26.</sub>
 
 ---
 
