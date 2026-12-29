@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #82
+### ⚽ Daily LJASP puzzle &middot; #83
 
 From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Gold XI 0 &ndash; 2 Green XI** &middot; 46'
+**Gold XI 0 &ndash; 2 Green XI** &middot; 75'
 
-> Half-time, and the dressing room is tense.
+> Fifteen minutes left and time is running out.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Go physical: win the duels, press high and attack second balls" and the engine boosts physicality (+12) and morale (+10), but costs stamina (-8). The visitors come out snapping into tackles, pressing high and fighting for every loose ball in the hosts' half.
+Call "Hold the shape: no risks, stay compact and wait for the moment" and the engine boosts physicality (+10) and morale (+8) and cuts risk (-10). The visitors keep their structure, refusing to be stretched, and wait for a gap to appear.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-28.</sub>
+<sub>Seeded by date. Last run: 2026-12-29.</sub>
 
 ---
 
