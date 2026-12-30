@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #83
+### ⚽ Daily LJASP puzzle &middot; #84
 
 From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Gold XI 0 &ndash; 2 Green XI** &middot; 75'
+**Red &amp; White XI 1 &ndash; 2 Red &amp; Blue XI** &middot; 65'
 
-> Fifteen minutes left and time is running out.
+> Sixty-five minutes gone.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Hold the shape: no risks, stay compact and wait for the moment" and the engine boosts physicality (+10) and morale (+8) and cuts risk (-10). The visitors keep their structure, refusing to be stretched, and wait for a gap to appear.
+Call "Bring on a target man and go direct" and the engine boosts physicality (+12) and momentum (+10), but adds risk (+8). A towering presence is sent on.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-29.</sub>
+<sub>Seeded by date. Last run: 2026-12-30.</sub>
 
 ---
 
