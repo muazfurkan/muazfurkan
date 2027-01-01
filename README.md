@@ -63,24 +63,24 @@ and some of it contains instructive failures I'd rather document than hide.
 
 ---
 
-### ⚽ Daily LJASP puzzle &middot; #85
+### ⚽ Daily LJASP puzzle &middot; #86
 
 From [LJASP](https://ljasp.com), a deterministic football management simulation I build. A new decision every day.
 
-**Claret XI 1 &ndash; 2 Black XI** &middot; 46'
+**Claret XI 1 &ndash; 2 Black XI** &middot; 66'
 
-> Half-time away from home, and the hosts have had the louder voice.
+> The game is on a knife-edge as the last half hour begins.
 
 **What's your call?**
 
 <details>
 <summary>Reveal</summary>
 
-Call "Match their intensity: press high and win the physical duels" and the engine boosts physicality (+12), but adds risk (+10). The visitors come out snapping into tackles, pressing the home back line high up the pitch and refusing to give an inch.
+Call "Double change: fresh legs in midfield and attack to restore energy" and the engine boosts stamina (+12) and momentum (+8) at no added risk. A double change for the visitors: fresh legs arrive to re-energise the midfield and reload the attack.
 
 </details>
 
-<sub>Seeded by date. Last run: 2026-12-31.</sub>
+<sub>Seeded by date. Last run: 2027-01-01.</sub>
 
 ---
 
